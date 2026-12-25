@@ -1,0 +1,33 @@
+[package]
+name = "trickshot"
+version = "1.2.0"
+edition = "2021"
+description = "Remaster of Trickshot (Bulldog Interactive) for Linux and Windows"
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "trickshot"
+path = "src/main.rs"
+
+[[bin]]
+name = "setup"
+path = "src/bin/setup.rs"
+
+[dependencies]
+wgpu = { version = "27.0.1", default-features = false, features = ["vulkan", "gles", "wgsl"] }
+winit = { version = "0.30.13", default-features = false, features = ["wayland", "x11", "rwh_06"] }
+png = "0.18"
+pollster = "0.4"
+bytemuck = { version = "1.25", features = ["derive"] }
+sha2 = { version = "0.11", default-features = false }
+getrandom = "0.4"
+libm = "0.2"
+flate2 = "1"
+miniz_oxide = "0.9"
+
+[profile.dev]
+opt-level = 2
+[profile.release]
+lto = "thin"

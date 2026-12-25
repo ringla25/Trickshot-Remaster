@@ -1,0 +1,9 @@
+/target/
+/dist/
+# originalna igra i sve napravljeno iz nje ostaje na tvom računaru
+/data/
+*.iso
+/marketing/
+# beleške i alati za proučavanje originala
+tools/analysis/
+__pycache__/

@@ -1,0 +1,52 @@
+# What this version changes in the original's menu.txt: "@ first line, lines taken out", then the new lines.
+@ 55 1
++&_Online              Play_with_friends_over_the_internet
++&_Options             Graphics,_sound_and_other_game_settings
+@ 60 0
++
++>> MENUINFO menu_online[] <<
++
++Online_Play           _
++&_Back                _
++&_Create_Room         Be_the_host_and_get_a_room_code_to_share
++&_Join_Room           Enter_the_code_the_host_gave_you
+@ 221 1
++&_Audio               Sound_effects
+@ 224 0
++&_Display             Screen_shape,_quality_and_graphics_driver
++&_Picture             Extra_effects,_filters_and_colours
+@ 226 0
++
++>> MENUINFO menu_display[] <<
++
++Display               _
++&_Back                _
++*_Screen:             Widescreen
++*_Window:             Full_screen
++*_Graphics:           Automatic
++*_Quality:            100%
++*_Vertical_Sync:      On
++*_Show_Frame_Rate:    Off
++
++>> MENUINFO menu_picture[] <<
++
++Picture               _
++&_Back                _
++*_Glow:               Soft
++*_Dark_Corners:       Off
++*_Film_Grain:         Off
++*_Sharpen:            Off
++*_Old_Screen:         Off
++*_Filter:             None
++*_Brightness:         Normal
++*_Contrast:           Normal
++*_Colour:             Normal
++*_Ball_Tracks:        Off
++*_Chalk_Dust:         On
++*_Reset_Picture       As_it_was
+@ 233 0
++*_Aiming_Help:        By_difficulty
++*_Computer's_Turn:    Normal
+@ 269 2
+@ 272 0
++*_Hush_in_Background: On
